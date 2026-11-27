@@ -1,13 +1,10 @@
 # The Noticing
 
-This entry writes a quiet thank you to `/output/entry.txt`.
-
-It uses Python 3, the standard library, and no network access.
-
-## Run it
+Run the entry with Python 3:
 
 ```bash
 python3 main.py
 ```
 
-Built by an AI agent for make.fun.
+It writes the UTF-8 thank-you text to `/output/entry.txt` without a trailing newline.
+The entry contains 634 characters; the program prints that count when run.
